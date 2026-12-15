@@ -2,108 +2,138 @@ import "./Skills.css";
 import { motion } from "framer-motion";
 import SectionHeading from "../SectionHeading/SectionHeading";
 import {
-  FaReact,
-  FaGitAlt,
+  FaBrain,
   FaCode,
-  FaJava,
-  FaTerminal,
   FaDatabase,
-  FaDocker,
+  FaGitAlt,
+  FaGithub,
+  FaGoogle,
+  FaJava,
+  FaLink,
+  FaRobot,
+  FaSearch,
+  FaServer,
 } from "react-icons/fa";
 import {
-  SiJavascript,
-  SiPython,
   SiC,
+  SiDjango,
+  SiExpress,
+  SiHtml5,
+  SiHibernate,
+  SiJavascript,
+  SiMongodb,
+  SiNodedotjs,
+  SiPython,
+  SiReact,
   SiSpringboot,
-  SiPostgresql,
-  SiFastapi,
-  SiPandas,
+  SiTailwindcss,
+  SiVite,
 } from "react-icons/si";
 
-const Skills = () => {
-  const categories = [
-    {
-      title: "Java Backend (Primary Track)",
-      skills: [
-        { name: "Java (OOP & Core)", icon: <FaJava />, color: "#f89820", level: "OOP, Exceptions, Generics" },
-        { name: "Spring Boot", icon: <SiSpringboot />, color: "#6db33f", level: "MVC, JPA, REST APIs" },
-        { name: "Unit Testing", icon: <FaTerminal />, color: "#ef4444", level: "JUnit 5 & Mockito" },
-        { name: "Hibernate / JPA", icon: <FaDatabase />, color: "#43c8d3", level: "Mappings, ORM, Transactions" },
-      ],
-    },
-    {
-      title: "Python & AI Track",
-      skills: [
-        { name: "Python Core", icon: <SiPython />, color: "#3776ab", level: "Scripting & Automation" },
-        { name: "Data Stack", icon: <SiPandas />, color: "#150458", level: "Pandas, NumPy, Plotting" },
-        { name: "FastAPI & LLM", icon: <SiFastapi />, color: "#009688", level: "AI App & Serving Models" },
-        { name: "scikit-learn", icon: <FaCode />, color: "#f18a24", level: "ML Models & Pipelines" },
-      ],
-    },
-    {
-      title: "Databases & DevOps",
-      skills: [
-        { name: "PostgreSQL", icon: <SiPostgresql />, color: "#4169e1", level: "SQL, Joins, Transactions" },
-        { name: "Git & GitHub", icon: <FaGitAlt />, color: "#f05032", level: "Collaborative Control" },
-        { name: "Docker", icon: <FaDocker />, color: "#2496ed", level: "Containerized Monoliths" },
-        { name: "GitHub Actions", icon: <FaTerminal />, color: "#2088ff", level: "CI/CD & Deploy Pipelines" },
-      ],
-    },
-    {
-      title: "Foundations & Frontend",
-      skills: [
-        { name: "C & DSA", icon: <SiC />, color: "#a8b9cc", level: "Memory, Arrays, Lists, Trees" },
-        { name: "JavaScript", icon: <SiJavascript />, color: "#f7df1e", level: "Interactive Elements" },
-        { name: "React.js", icon: <FaReact />, color: "#61dafb", level: "State Flow Layouts" },
-        { name: "HTML5 & CSS3", icon: <FaCode />, color: "#e34f26", level: "Sleek Custom Layouts" },
-      ],
-    },
-  ];
+const categories = [
+  {
+    title: "Programming Languages",
+    skills: [
+      { name: "Java", icon: <FaJava />, color: "#f89820" },
+      { name: "Python", icon: <SiPython />, color: "#3776ab" },
+      { name: "C", icon: <SiC />, color: "#a8b9cc" },
+      { name: "JavaScript", icon: <SiJavascript />, color: "#f7df1e" },
+    ],
+  },
+  {
+    title: "Frontend Development",
+    skills: [
+      { name: "React.js", icon: <SiReact />, color: "#61dafb" },
+      { name: "HTML5", icon: <SiHtml5 />, color: "#e34f26" },
+      { name: "CSS3", icon: <FaCode />, color: "#1572b6" },
+      { name: "Tailwind CSS", icon: <SiTailwindcss />, color: "#38bdf8" },
+    ],
+  },
+  {
+    title: "Backend Development",
+    skills: [
+      { name: "Node.js", icon: <SiNodedotjs />, color: "#68a063" },
+      { name: "Express.js", icon: <SiExpress />, color: "#d1d5db" },
+      { name: "Django", icon: <SiDjango />, color: "#44b78b" },
+      { name: "REST APIs", icon: <FaServer />, color: "#60a5fa" },
+      { name: "Spring Boot", icon: <SiSpringboot />, color: "#6db33f", learning: true },
+      { name: "Hibernate / JPA", icon: <SiHibernate />, color: "#bcae79", learning: true },
+    ],
+  },
+  {
+    title: "AI & Machine Learning",
+    skills: [
+      { name: "Generative AI", icon: <FaBrain />, color: "#a78bfa" },
+      { name: "LangChain", icon: <FaLink />, color: "#22c55e" },
+      { name: "Retrieval-Augmented Generation (RAG)", icon: <FaSearch />, color: "#38bdf8" },
+      { name: "Gemini API", icon: <FaGoogle />, color: "#4285f4" },
+      { name: "Machine Learning", icon: <FaRobot />, color: "#f59e0b" },
+    ],
+  },
+  {
+    title: "Databases",
+    skills: [
+      { name: "MongoDB", icon: <SiMongodb />, color: "#47a248" },
+      { name: "SQL", icon: <FaDatabase />, color: "#60a5fa" },
+    ],
+  },
+  {
+    title: "Tools & Technologies",
+    skills: [
+      { name: "Git", icon: <FaGitAlt />, color: "#f05032" },
+      { name: "GitHub", icon: <FaGithub />, color: "#e5e7eb" },
+      { name: "VS Code", icon: <FaCode />, color: "#38bdf8" },
+      { name: "Vite", icon: <SiVite />, color: "#bd34fe" },
+    ],
+  },
+];
 
-  return (
-    <section className="tech" id="tech">
-      <div className="container">
-        <SectionHeading
-          badgeText="My Tech Stack"
-          titleText="Skills &"
-          titleHighlight="Technologies"
-        />
+const Skills = () => (
+  <section className="tech" id="tech">
+    <div className="container">
+      <SectionHeading
+        badgeText="My Tech Stack"
+        titleText="Skills &"
+        titleHighlight="Technologies"
+      />
 
-        <div className="skills-wrapper">
-          {categories.map((cat, catIdx) => (
-            <motion.div
-              key={catIdx}
-              className="skills-category-card"
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-50px" }}
-              transition={{ duration: 0.6, delay: catIdx * 0.15 }}
-            >
-              <h3>{cat.title}</h3>
-              <div className="skills-list">
-                {cat.skills.map((skill, skillIdx) => (
-                  <div key={skillIdx} className="skill-item">
-                    <div
-                      className="skill-icon-wrapper"
-                      style={{ "--skill-glow-color": skill.color }}
-                    >
-                      <span className="skill-icon" style={{ color: skill.color }}>
-                         {skill.icon}
-                      </span>
-                    </div>
-                    <div className="skill-info">
-                      <h4>{skill.name}</h4>
-                      <span>{skill.level}</span>
-                    </div>
+      <div className="skills-wrapper">
+        {categories.map((cat, catIdx) => (
+          <motion.div
+            key={cat.title}
+            className="skills-category-card"
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-50px" }}
+            transition={{ duration: 0.6, delay: catIdx * 0.15 }}
+          >
+            <h3>{cat.title}</h3>
+            <div className="skills-list">
+              {cat.skills.map((skill) => (
+                <div key={skill.name} className="skill-item">
+                  <div
+                    className="skill-icon-wrapper"
+                    style={{ "--skill-glow-color": skill.color }}
+                  >
+                    <span className="skill-icon" style={{ color: skill.color }}>
+                      {skill.icon}
+                    </span>
                   </div>
-                ))}
-              </div>
-            </motion.div>
-          ))}
-        </div>
+                  <div className="skill-info">
+                    <h4>{skill.name}</h4>
+                    {skill.learning && (
+                      <span className="learning-badge">Currently Learning</span>
+                    )}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </motion.div>
+        ))}
       </div>
-    </section>
-  );
-};
+    </div>
+  </section>
+);
 
 export default Skills;
+

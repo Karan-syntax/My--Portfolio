@@ -106,6 +106,7 @@
 .detail-row {
   display: flex;
   justify-content: space-between;
+  gap: 12px;
   font-size: 0.9rem;
 }
 
@@ -115,7 +116,16 @@
 }
 
 .detail-row span {
+  min-width: 0;
+  overflow-wrap: anywhere;
   color: var(--text-primary);
+  text-align: right;
+}
+
+.detail-row a {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  text-align: right;
 }
 
 .about-tags {
@@ -152,12 +162,13 @@
 
 .about-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 16px;
   margin-top: 36px;
 }
 
 .about-grid-card {
+  min-width: 0;
   background: rgba(18, 37, 51, 0.45);
   border: 1px solid rgba(94, 163, 163, 0.15);
   border-radius: 16px;
@@ -195,12 +206,6 @@
 /* =========================
    RESPONSIVE LAYOUT
    ========================= */
-
-@media (max-width: 1200px) {
-  .about-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
 
 @media (max-width: 1024px) {
   .about-wrapper {

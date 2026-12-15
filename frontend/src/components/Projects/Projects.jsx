@@ -6,12 +6,17 @@ import SectionHeading from "../SectionHeading/SectionHeading";
 import { FaGithub, FaExternalLinkAlt } from "react-icons/fa";
 const API_URL = import.meta.env.VITE_API_URL || "http://localhost:5001";
 
-const Projects = () => {
-  const [projects, setProjects] = useState([]);
-  const [loading, setLoading] = useState(true);
+const studyLensProject = {
+  _id: "studylens",
+  title: "StudyLens - Smart Knowledge & Study Assistant",
+  description:
+    "A document-grounded RAG assistant for PDFs, webpages, and YouTube transcripts, with context-grounded answers and inspectable source passages.",
+  technologies: ["Python", "LangChain", "Gemini API"],
+  liveLink: "https://studylens.streamlit.app/",
+  gitLink: "https://github.com/Karan-syntax/StudyLens",
+};
 
-  // Fallback projects if the backend is not running
-  const fallbackProjects = [
+const fallbackProjects = [
   {
     _id: "1",
     title: "Personal Expense Tracker",
@@ -19,8 +24,7 @@ const Projects = () => {
       "A lightweight command-line financial manager built in C. Supports category budgeting, transaction records, statistics, and persistent file logging.",
     technologies: ["C Programming", "Data Structures", "File I/O"],
     liveLink: "#",
-    gitLink:
-      "https://github.com/Karan-syntax/personal-expense-tracker",
+    gitLink: "https://github.com/Karan-syntax/personal-expense-tracker",
   },
   {
     _id: "2",
@@ -31,31 +35,35 @@ const Projects = () => {
     liveLink: "https://ai-weather-app-iota.vercel.app",
     gitLink: "https://github.com/Karan-syntax/Ai-weather-App",
   },
-    {
+  {
     _id: "3",
     title: "SYNORA - GenAI Workspace",
     description:
       "A modern AI-powered workspace designed to bring multiple generative AI capabilities together in one application, with intelligent interactions and a responsive productivity-focused interface.",
-    technologies: [
-      "React",
-      "TypeScript",
-      "Express",
-      "MongoDB",
-      "Groq API",
-      "Sarvam AI",
-    ],
+    technologies: ["React", "TypeScript", "Express", "MongoDB", "Groq API", "Sarvam AI"],
     liveLink: "https://synora-beige.vercel.app",
     gitLink: "https://github.com/Karan-syntax/SYNORA",
   },
+  studyLensProject,
 ];
+
+const mergeStudyLens = (projects) =>
+  projects.some((project) => project.title?.toLowerCase().includes("studylens"))
+    ? projects
+    : [...projects, studyLensProject];
+
+const Projects = () => {
+  const [projects, setProjects] = useState([]);
+  const [loading, setLoading] = useState(true);
+
   useEffect(() => {
     const fetchProjects = async () => {
       try {
         const response = await axios.get(`${API_URL}/api/projects`);
         if (response.data && response.data.length > 0) {
-          setProjects(response.data);
+          setProjects(mergeStudyLens(response.data));
         } else {
-          setProjects(fallbackProjects);
+          setProjects(mergeStudyLens(fallbackProjects));
         }
       } catch (error) {
         console.warn("Backend API not reachable. Using local fallback projects list.", error);
@@ -106,24 +114,26 @@ const Projects = () => {
                     ))}
                   </div>
 
-                  <div className="project-links">
-                    <a
+                  {(project.gitLink && project.gitLink !== "#") || (project.liveLink && project.liveLink !== "#") ? (
+                    <div className="project-links">
+                    {project.gitLink && project.gitLink !== "#" && <a
                       href={project.gitLink || "#"}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="project-link-btn"
                     >
                       <FaGithub /> GitHub
-                    </a>
-                    <a
+                    </a>}
+                    {project.liveLink && project.liveLink !== "#" && <a
                       href={project.liveLink || "#"}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="project-link-btn primary"
                     >
                       <FaExternalLinkAlt /> Live Demo
-                    </a>
-                  </div>
+                    </a>}
+                    </div>
+                  ) : null}
                 </div>
               </motion.div>
             ))}

@@ -49,21 +49,21 @@ const Hero = () => {
         >
           <div className="hero-badge">
             <span className="badge-spark">⚡</span>
-            <span>BACKEND DEVELOPMENT & AI INTEGRATION</span>
+            <span>AI &amp; MACHINE LEARNING | BACKEND DEVELOPMENT</span>
           </div>
 
           <h1 className="hero-title">
             Crafting <br />
-            <span className="gradient-text">Robust Backends</span> <br />
-            & Intelligent Systems.
+            <span className="gradient-text">Intelligent Applications</span> <br />
+            &amp; Robust Backends.
           </h1>
 
           <h3 className="hero-subtitle">
-            Third-Year <span className="highlight-text">Java Full Stack Developer</span>
+            Third-Year <span className="highlight-text">Computer Science Student</span>
           </h3>
 
           <p className="hero-description">
-            I am a student at <span className="bold-highlight">Narula Institute of Technology</span>, Kolkata. I specialize in building scalable Java backend monoliths and REST APIs using Spring Boot, coupled with Python for automation, data science, and AI/ML integrations.
+            I am a B.Tech Computer Science and Engineering student specializing in AI and Machine Learning at Narula Institute of Technology, Kolkata, and a Trainee Intern at Euphoria. I build full-stack applications and AI-powered tools, with current work involving RAG, LangChain, and machine-learning workflows.
           </p>
 
           <div className="hero-buttons">
@@ -101,8 +101,8 @@ const Hero = () => {
                 <FaStar className="stat-icon" />
               </div>
               <div className="stat-text">
-                <h2>3rd</h2>
-                <span>Year CSE</span>
+              <h2>8.15</h2>
+              <span>CGPA / 10</span>
               </div>
             </div>
           </div>
@@ -131,8 +131,8 @@ const Hero = () => {
               <div className="center-glow"></div>
               <h2 className="center-brand">KARAN</h2>
               <div className="brand-divider"></div>
-              <p className="center-role">BACKEND & AI</p>
-              <p className="center-tagline">Building robust backend & data solutions.</p>
+              <p className="center-role">AI &amp; MACHINE LEARNING</p>
+              <p className="center-tagline">Building intelligent, practical software.</p>
             </div>
 
             {/* Orbiting Tech Icons */}

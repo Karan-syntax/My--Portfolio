@@ -1,7 +1,7 @@
 import "./About.css";
 import { motion } from "framer-motion";
 import SectionHeading from "../SectionHeading/SectionHeading";
-import { FaGraduationCap, FaCode, FaAward, FaReact, FaGithub, FaLinkedin } from "react-icons/fa";
+import { FaGraduationCap, FaCode, FaAward, FaBrain, FaBriefcase } from "react-icons/fa";
 import profileImg from "../../assets/images/profile.jpg";
 
 const About = () => {
@@ -30,17 +30,17 @@ const About = () => {
                   <img src={profileImg} alt="Karan Kumar Verma" className="profile-img" />
                 </div>
                 <h3>Karan Kumar Verma</h3>
-                <p className="card-role">Java Full Stack Developer</p>
+                <p className="card-role">Computer Science Student | AI &amp; Machine Learning</p>
                 
                 <div className="card-details">
                   <div className="detail-row">
                     <strong>Location:</strong> <span>Kolkata, India</span>
                   </div>
                   <div className="detail-row">
-                    <strong>Focus:</strong> <span>Java Backend & AI Integration</span>
+                    <strong>Education:</strong> <span>B.Tech CSE (AI &amp; ML)</span>
                   </div>
                   <div className="detail-row">
-                    <strong>Email:</strong> <span>karan.kr.v@gmail.com</span>
+                    <strong>Email:</strong> <span>karan.kr.v24@gmail.com</span>
                   </div>
                   <div className="detail-row">
                     <strong>GitHub:</strong> <a href="https://github.com/Karan-syntax" target="_blank" rel="noopener noreferrer" style={{color: "var(--primary)", textDecoration: "underline"}}>github.com/Karan-syntax</a>
@@ -52,8 +52,7 @@ const About = () => {
 
                 <div className="about-tags">
                   <span className="about-tag">Java / Spring Boot</span>
-                  <span className="about-tag">Python / FastAPI</span>
-                  <span className="about-tag">PostgreSQL / SQL</span>
+                  <span className="about-tag">Python / AI &amp; ML</span>
                   <span className="about-tag">React / JavaScript</span>
                 </div>
               </div>
@@ -69,35 +68,47 @@ const About = () => {
             transition={{ duration: 0.8 }}
           >
             <p className="about-text">
-              I am Karan Kumar Verma, a Third-year student at Narula Institute of Technology, Kolkata, specializing as a Java Full Stack Developer. I enjoy designing clean, scalable backend systems, working with relational databases, and integrating Python-powered AI/ML features into web applications.
+              I am a B.Tech Computer Science and Engineering student specializing in AI and Machine Learning at Narula Institute of Technology, Kolkata. I build full-stack applications and AI-powered tools, with a strong interest in backend and software engineering.
             </p>
             <p className="about-text">
-              Rather than just learning concepts theoretically, I focus on building real-world projects, testing them thoroughly, and deploying them. My goal is to build secure, robust software that solves practical user problems.
+              As a Trainee Intern at Euphoria, I am gaining practical experience with retrieval-augmented generation, LangChain, document processing, embeddings, and machine-learning workflows.
             </p>
 
             <div className="about-grid">
               <div className="about-grid-card">
-                <FaCode className="grid-card-icon" />
-                <h4>Backend Dev</h4>
-                <p>Designing REST APIs and business logic using Java, Spring Boot, and PostgreSQL</p>
-              </div>
-
-              <div className="about-grid-card">
                 <FaGraduationCap className="grid-card-icon" />
-                <h4>Data & AI</h4>
-                <p>Processing data with Pandas/NumPy and serving models with Python/FastAPI</p>
+                <h4>Education</h4>
+                <p>B.Tech CSE (AI &amp; ML), Narula Institute of Technology. CGPA: 8.15/10. Expected 2028.</p>
               </div>
 
               <div className="about-grid-card">
-                <FaReact className="grid-card-icon" />
-                <h4>Full-Stack</h4>
-                <p>Building client-side layouts, state flows, and modular components in React</p>
+                <FaBriefcase className="grid-card-icon" />
+                <h4>Experience</h4>
+                <p>Trainee Intern at Euphoria, gaining practical exposure to RAG and LangChain.</p>
+              </div>
+
+              <div className="about-grid-card">
+                <FaBrain className="grid-card-icon" />
+                <h4>AI &amp; Machine Learning</h4>
+                <p>Exploring document processing, embeddings, retrieval workflows, and machine learning.</p>
               </div>
 
               <div className="about-grid-card">
                 <FaAward className="grid-card-icon" />
-                <h4>DSA & OOP</h4>
-                <p>Solving problem patterns and mastering OOP concepts, lists, heaps, and trees</p>
+                <h4>Software Development</h4>
+                <p>Building full-stack applications and backend services to solve practical problems.</p>
+              </div>
+
+              <div className="about-grid-card">
+                <FaAward className="grid-card-icon" />
+                <h4>Certifications &amp; Training</h4>
+                <p>Programming in Java (NPTEL), Python with Django, Generative AI, and Machine Learning (MathWorks).</p>
+              </div>
+
+              <div className="about-grid-card">
+                <FaGraduationCap className="grid-card-icon" />
+                <h4>Community</h4>
+                <p>ISF Student Chapter member, an IEEE-regulated chapter.</p>
               </div>
             </div>
           </motion.div>
