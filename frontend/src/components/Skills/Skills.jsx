@@ -4,7 +4,9 @@ import SectionHeading from "../SectionHeading/SectionHeading";
 import {
   FaBrain,
   FaCode,
+  FaCogs,
   FaDatabase,
+  FaDocker,
   FaGitAlt,
   FaGithub,
   FaGoogle,
@@ -13,16 +15,15 @@ import {
   FaRobot,
   FaSearch,
   FaServer,
+  FaShieldAlt,
 } from "react-icons/fa";
 import {
   SiC,
   SiDjango,
-  SiExpress,
   SiHtml5,
   SiHibernate,
   SiJavascript,
   SiMongodb,
-  SiNodedotjs,
   SiPython,
   SiReact,
   SiSpringboot,
@@ -50,14 +51,26 @@ const categories = [
     ],
   },
   {
-    title: "Backend Development",
+    title: "Java Backend Foundations",
     skills: [
-      { name: "Node.js", icon: <SiNodedotjs />, color: "#68a063" },
-      { name: "Express.js", icon: <SiExpress />, color: "#d1d5db" },
-      { name: "Django", icon: <SiDjango />, color: "#44b78b" },
-      { name: "REST APIs", icon: <FaServer />, color: "#60a5fa" },
       { name: "Spring Boot", icon: <SiSpringboot />, color: "#6db33f", learning: true },
       { name: "Hibernate / JPA", icon: <SiHibernate />, color: "#bcae79", learning: true },
+      { name: "Spring Core", icon: <SiSpringboot />, color: "#6db33f", roadmap: true, primary: true },
+      { name: "Java Collections & Streams", icon: <FaJava />, color: "#f89820", roadmap: true, primary: true },
+      { name: "JDBC", icon: <FaDatabase />, color: "#60a5fa", roadmap: true },
+      { name: "Maven", icon: <FaCogs />, color: "#d8b4fe", roadmap: true },
+    ],
+  },
+  {
+    title: "Backend APIs & Quality",
+    skills: [
+      { name: "REST APIs", icon: <FaServer />, color: "#60a5fa" },
+      { name: "OpenAPI / Swagger", icon: <FaCode />, color: "#85ea2d", roadmap: true },
+      { name: "JUnit 5 & Mockito", icon: <FaCode />, color: "#ef4444", roadmap: true },
+      { name: "Spring Security & JWT", icon: <FaShieldAlt />, color: "#6db33f", roadmap: true },
+      { name: "API Validation & Exception Handling", icon: <FaCode />, color: "#a78bfa", roadmap: true, primary: true },
+      { name: "Django", icon: <SiDjango />, color: "#44b78b" },
+      { name: "FastAPI", icon: <FaServer />, color: "#009688", roadmap: true },
     ],
   },
   {
@@ -71,19 +84,17 @@ const categories = [
     ],
   },
   {
-    title: "Databases",
+    title: "Databases & Tools",
     skills: [
       { name: "MongoDB", icon: <SiMongodb />, color: "#47a248" },
       { name: "SQL", icon: <FaDatabase />, color: "#60a5fa" },
-    ],
-  },
-  {
-    title: "Tools & Technologies",
-    skills: [
+      { name: "PostgreSQL", icon: <FaDatabase />, color: "#4169e1", roadmap: true },
+      { name: "Database Design & Normalization", icon: <FaDatabase />, color: "#93c5fd", roadmap: true },
       { name: "Git", icon: <FaGitAlt />, color: "#f05032" },
       { name: "GitHub", icon: <FaGithub />, color: "#e5e7eb" },
       { name: "VS Code", icon: <FaCode />, color: "#38bdf8" },
       { name: "Vite", icon: <SiVite />, color: "#bd34fe" },
+      { name: "Docker", icon: <FaDocker />, color: "#2496ed", roadmap: true },
     ],
   },
 ];
@@ -124,6 +135,7 @@ const Skills = () => (
                     {skill.learning && (
                       <span className="learning-badge">Currently Learning</span>
                     )}
+                    {skill.primary && <span className="primary-skill-badge">Java Focus</span>}
                   </div>
                 </div>
               ))}

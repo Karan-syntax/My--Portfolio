@@ -81,7 +81,7 @@ const Hero = () => {
                 <FaCode className="stat-icon" />
               </div>
               <div className="stat-text">
-                <h2>08+</h2>
+              <h2>4</h2>
                 <span>Projects</span>
               </div>
             </div>
@@ -91,8 +91,8 @@ const Hero = () => {
                 <FaCube className="stat-icon" />
               </div>
               <div className="stat-text">
-                <h2>12+</h2>
-                <span>Skills</span>
+              <h2>35</h2>
+                <span>Skills &amp; Tech</span>
               </div>
             </div>
 
